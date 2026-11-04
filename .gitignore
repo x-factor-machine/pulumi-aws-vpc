@@ -1,0 +1,34 @@
+# Binarios y artefactos de compilación de Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/bin/
+/dist/
+
+# Cobertura y profiling
+*.cover
+coverage.*
+*.prof
+
+# Dependencias vendored (se resuelven con go.mod/go.sum)
+/vendor/
+
+# Estado y secretos de Pulumi
+.pulumi/
+Pulumi.*.yaml.bak
+# Stacks locales/personales (no versionar; ver *.example)
+examples/*/Pulumi.local.yaml
+
+# Entorno local
+.env
+*.local
+
+# Archivos de editores / SO
+.DS_Store
+.idea/
+*.swp
+*~

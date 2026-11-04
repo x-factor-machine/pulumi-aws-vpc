@@ -1,0 +1,20 @@
+# Ejemplo de stack para probar el componente contra LocalStack.
+# Copiar a Pulumi.local.yaml y ejecutar: pulumi up --stack local
+#
+#   cp Pulumi.local.yaml.example Pulumi.local.yaml
+#   pulumi stack init local
+#   pulumi up
+#
+# Las credenciales son valores dummy que LocalStack acepta; no son secretos reales.
+config:
+  aws:region: us-east-2
+  aws:accessKey: test
+  aws:secretKey: test
+  aws:skipCredentialsValidation: "true"
+  aws:skipMetadataApiCheck: "true"
+  aws:skipRequestingAccountId: "true"
+  aws:endpoints:
+    - ec2: http://localhost:4566
+      iam: http://localhost:4566
+      sts: http://localhost:4566
+  aws:maxRetries: "0"

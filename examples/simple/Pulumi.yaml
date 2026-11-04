@@ -1,0 +1,3 @@
+name: pulumi-aws-vpc-example
+runtime: go
+description: Example usage of the pulumi-aws-vpc component Library
