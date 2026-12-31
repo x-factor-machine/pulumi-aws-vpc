@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: pulumi-aws-vpc
+  title: Pulumi AWS VPC
+  description: Reusable Pulumi component in Go for a multi-tier AWS VPC
+  tags: [pulumi, aws, go]
+  annotations:
+    github.com/project-slug: x-factor-machine/pulumi-aws-vpc
+spec:
+  type: library
+  lifecycle: experimental
+  owner: user:default/slashispy

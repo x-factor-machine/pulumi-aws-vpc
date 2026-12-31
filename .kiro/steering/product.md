@@ -2,7 +2,7 @@
 
 ## Qué es
 
-Biblioteca de componentes de Pulumi para Go (`github.com/slashispy/pulumi-aws-vpc`)
+Biblioteca de componentes de Pulumi para Go (`github.com/x-factor-machine/pulumi-aws-vpc`)
 que crea una VPC de AWS con una topología de red predefinida y opinada. Se consume
 como dependencia Go, no como CLI ni servicio.
 

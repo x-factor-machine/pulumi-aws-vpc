@@ -1,4 +1,4 @@
-module github.com/slashispy/pulumi-aws-vpc
+module github.com/x-factor-machine/pulumi-aws-vpc
 
 go 1.26
 

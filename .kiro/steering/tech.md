@@ -2,7 +2,7 @@
 
 ## Lenguaje y toolchain
 
-- Go 1.26 (module `github.com/slashispy/pulumi-aws-vpc`). Toolchain local verificada: go 1.27.x.
+- Go 1.26 (module `github.com/x-factor-machine/pulumi-aws-vpc`). Toolchain local verificada: go 1.27.x.
 - Pulumi Go SDK: `github.com/pulumi/pulumi/sdk/v3`.
 - Pulumi AWS provider: `github.com/pulumi/pulumi-aws/sdk/v6`.
 

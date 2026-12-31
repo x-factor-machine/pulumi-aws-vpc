@@ -2,7 +2,7 @@ package main
 
 import (
 	"github.com/pulumi/pulumi/sdk/v3/go/pulumi"
-	"github.com/slashispy/pulumi-aws-vpc/vpc"
+	"github.com/x-factor-machine/pulumi-aws-vpc/vpc"
 )
 
 func main() {
